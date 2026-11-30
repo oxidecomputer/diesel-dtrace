@@ -10,8 +10,8 @@ checksum = "5f0e0fee31ef5ed1ba1316088939cea399010ed7731dba877ed44aeb407a75ea"
 
 [[package]]
 name = "async-bb8-diesel"
-version = "0.3.0"
-source = "git+https://github.com/oxidecomputer/async-bb8-diesel#f049570ff89080b2385c637af4c0e614b0a124a4"
+version = "0.3.1"
+source = "git+https://github.com/oxidecomputer/async-bb8-diesel#0bf1d5a77ca59a8fc5212608ea8219c9d5381c69"
 dependencies = [
  "async-trait",
  "bb8",
